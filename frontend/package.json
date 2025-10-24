@@ -1,0 +1,34 @@
+{
+  "name": "@p2p-e2ee-chat/frontend",
+  "version": "1.0.0",
+  "description": "React frontend for P2P E2EE chat",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@automerge/automerge": "^2.2.9",
+    "@chainsafe/libp2p-gossipsub": "^14.1.2",
+    "@libp2p/kad-dht": "^16.0.6",
+    "@libp2p/mplex": "^12.0.7",
+    "@libp2p/webrtc": "^6.0.7",
+    "@p2p-e2ee-chat/shared": "*",
+    "@privacyresearch/libsignal-protocol-typescript": "^0.0.16",
+    "buffer": "^6.0.3",
+    "ethers": "^6.15.0",
+    "libp2p": "^0.46.0",
+    "merkletreejs": "^0.3.11",
+    "multiformats": "^12.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  }
+}
